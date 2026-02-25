@@ -1,0 +1,18 @@
+[project]
+name = "vbacopilot"
+version = "0.1.0"
+description = "VBA modernization and copilot tool"
+authors = [
+    {name = "User", email = "user@example.com"},
+]
+dependencies = [
+    "pywin32>=306",
+]
+requires-python = ">=3.10"
+
+[project.scripts]
+vba = "agent.adapter.cli_adapter:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
